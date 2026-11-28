@@ -9,7 +9,7 @@
 </p>
 
 <p align="center"><b>IEEE Robotics and Automation Letters (RA-L), 2026</b> &nbsp;|&nbsp; <a href="https://ieeexplore.ieee.org/abstract/document/11802869">RAL</a></p>  <a href="https://arxiv.org/abs/2606.29494">arXiv</a></p>
-
+ 
 
 <p align="center"><img src="assets/teaser.jpg" alt="VCS-SLAM overview" width="85%"></p>
 
